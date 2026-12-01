@@ -14,8 +14,9 @@ export const verticalBar = "|";
 export const openBracket = "(";
 export const closeBracket = ")";
 export const questionMark = "?";
-export const endOfLine = "<END_OF_LINE>";
+export const escapedBacktick = "\\`";
 export const noWhitespace = "<NO_WHITESPACE>";
+export const endOfLine = "<END_OF_LINE>";
 
 export default {
   plus,
@@ -32,6 +33,7 @@ export default {
   openBracket,
   closeBracket,
   questionMark,
-  endOfLine,
-  noWhitespace
+  escapedBacktick,
+  noWhitespace,
+  endOfLine
 };
