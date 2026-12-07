@@ -2,7 +2,6 @@
 
 export const typeType = "type";
 export const nameType = "name";
-export const integerType = "integer";
 export const commentType = "comment";
 export const backtickType = "backtick";
 export const endOfLineType = "end-of-line";
@@ -19,7 +18,6 @@ export const middleOfMultiLineCommentType = `middle-of-multi-line ${commentType}
 export default {
   typeType,
   nameType,
-  integerType,
   commentType,
   backtickType,
   endOfLineType,
