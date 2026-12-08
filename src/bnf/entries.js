@@ -11,6 +11,9 @@ const entries = [
     "backtick": "^`"
   },
   {
+    "hyphen": "^-"
+  },
+  {
     "name": "^[\\w~]+"
   },
   {
