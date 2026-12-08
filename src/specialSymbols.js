@@ -1,6 +1,7 @@
 "use strict";
 
 export const plus = "+";
+export const hyphen = "-";
 export const opaque = ".";
 export const epsilon = "ε";
 export const backtick = "`";
@@ -20,6 +21,7 @@ export const endOfLine = "<END_OF_LINE>";
 
 export default {
   plus,
+  hyphen,
   opaque,
   epsilon,
   backtick,
