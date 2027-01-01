@@ -1,7 +1,7 @@
 {
   "name": "occam-lexers",
   "author": "James Smith",
-  "version": "24.0.40",
+  "version": "24.0.41",
   "license": "MIT, Anti-996",
   "homepage": "https://github.com/djalbat/occam-lexers",
   "description": "Occam's lexers.",
@@ -10,17 +10,17 @@
     "url": "https://github.com/djalbat/occam-lexers"
   },
   "dependencies": {
-    "necessary": "^17.7.2"
+    "necessary": "^17.7.16"
   },
   "devDependencies": {
     "@swc/core": "1.13.20",
     "easy": "^25.1.2",
-    "easy-layout": "^6.0.388",
+    "easy-layout": "^6.0.389",
     "easy-with-style": "^3.0.622",
     "esbuild": "0.11.14",
     "juxtapose": "^4.0.147",
     "lively-cli": "^3.0.3",
-    "subservience": "^1.2.14",
+    "subservience": "^1.2.20",
     "watchful-cli": "^1.7.102"
   },
   "scripts": {
